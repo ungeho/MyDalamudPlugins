@@ -3,9 +3,9 @@
     "Author": "kudryavka",
     "Name": "ActionLens",
     "InternalName": "ActionLens",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.2.0.0",
     "Punchline": "アクションの範囲・威力・使い分けを Tooltip に表示 / Shows action area, potency and comparisons in tooltips.",
-    "Description": "アクションの Tooltip に、効果範囲の形と寸法、対象数による威力の比較、継続効果の合計、推定回復量などを追記します。範囲プレビューと回復量シミュレーションの画面もあります。/actionlens で設定を開きます。\n数値は理論値や推定値で、未検証のものには印を付けています。ワールド表示の Direct3D 11 の描画方式は、実験的な機能です(初期状態は無効)。自動操作はせず、敵の攻撃の予兆も表示しません。\n\nActionLens helps you understand actions: area shape, range, potency, comparisons by number of targets, and estimated healing. It also has an area preview and a healing simulator. Type /actionlens to open the settings.\nValues are theoretical or estimated, and unverified ones are marked. The Direct3D 11 world overlay is experimental and off by default. It does not automate combat, actions or targeting, and it does not show enemy attack telegraphs.",
+    "Description": "アクションの Tooltip に、効果範囲の形と寸法、対象数による威力の比較、継続効果の合計と速度補正、推定回復量などを追記します。範囲プレビューと回復量シミュレーションの画面もあります。/actionlens で設定を開きます。\n数値は理論値や推定値で、未検証のものには印を付けています。ワールド表示の Direct3D 11 の描画方式は、実験的な機能です(初期状態は無効)。自動操作はせず、敵の攻撃の予兆も表示しません。\n\nActionLens helps you understand actions: area shape, range, potency, comparisons by number of targets, speed-adjusted effects over time, and estimated healing. It also has an area preview and a healing simulator. Type /actionlens to open the settings.\nValues are theoretical or estimated, and unverified ones are marked. The Direct3D 11 world overlay is experimental and off by default. It does not automate combat, actions or targeting, and it does not show enemy attack telegraphs.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/ungeho/ActionLens",
@@ -24,9 +24,9 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/ungeho/ActionLens/releases/download/v0.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/ungeho/ActionLens/releases/download/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/ungeho/ActionLens/releases/download/v0.1.0/latest.zip",
-    "LastUpdate": 1798012675
+    "DownloadLinkInstall": "https://github.com/ungeho/ActionLens/releases/download/v0.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ungeho/ActionLens/releases/download/v0.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ungeho/ActionLens/releases/download/v0.2.0/latest.zip",
+    "LastUpdate": 1798030541
   }
 ]

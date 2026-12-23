@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/ungeho/MyDalamudPlugins/master/pluginmaster.js
 <!-- plugins:start -->
 | | プラグイン | 説明 | 状態 | 開発・不具合報告 |
 |---|---|---|---|---|
-| <img src="icons/ActionLens.png" width="64" alt=""> | **ActionLens** | アクションの効果範囲・威力・使い分けを Tooltip に表示します。範囲プレビューと回復量シミュレーションの画面もあります。 | 公開中<br>0.1.0.0(API 15) | [リポジトリ](https://github.com/ungeho/ActionLens)<br>[不具合報告](https://github.com/ungeho/ActionLens/issues) |
+| <img src="icons/ActionLens.png" width="64" alt=""> | **ActionLens** | アクションの効果範囲・威力・使い分けを Tooltip に表示します。範囲プレビューと回復量シミュレーションの画面もあります。 | 公開中<br>0.2.0.0(API 15) | [リポジトリ](https://github.com/ungeho/ActionLens)<br>[不具合報告](https://github.com/ungeho/ActionLens/issues) |
 <!-- plugins:end -->
 
 「準備中」のプラグインは、上の URL を登録しても、まだ Dalamud の一覧に出ません。
