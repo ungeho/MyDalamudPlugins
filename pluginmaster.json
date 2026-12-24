@@ -28,5 +28,35 @@
     "DownloadLinkUpdate": "https://github.com/ungeho/ActionLens/releases/download/v0.2.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/ungeho/ActionLens/releases/download/v0.2.0/latest.zip",
     "LastUpdate": 1798030541
+  },
+  {
+    "Author": "kudryavka",
+    "Name": "SimpleLens",
+    "InternalName": "SimpleLens",
+    "AssemblyVersion": "0.1.0.0",
+    "Punchline": "スキルの範囲・対象数の目安とコンボの順番を、Tooltip にアイコンで表示 / Shows area shape, suggested targets and combo order as icons in tooltips.",
+    "Description": "スキルの Tooltip の長い説明文を、範囲攻撃の形と対象数の目安、コンボの順番を示すアイコンに置き換えます。Shift キーを押している間は公式の Tooltip に戻ります。/simplelens で設定を開きます。\n対象数は厳密な最適化の結果ではなく、簡易的な目安です。ActionLens が有効な間は、自動で表示を止めます。自動操作はせず、敵の攻撃の予兆も表示しません。\n\nSimpleLens replaces the long description in action tooltips with icons: the shape of an area attack, a suggested number of targets, and the order of a combo. Hold Shift to see the official tooltip. Type /simplelens to open the settings.\nThe number of targets is a simple guideline, not strict optimization. SimpleLens stops its display while ActionLens is enabled. It does not automate anything, and it does not show enemy attack telegraphs.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/ungeho/SimpleLens",
+    "IconUrl": "https://raw.githubusercontent.com/ungeho/SimpleLens/main/images/icon.png",
+    "Tags": [
+      "action",
+      "tooltip",
+      "skill",
+      "combo",
+      "range"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "CanUnloadAsync": false,
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/ungeho/SimpleLens/releases/download/v0.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/ungeho/SimpleLens/releases/download/v0.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/ungeho/SimpleLens/releases/download/v0.1.0/latest.zip",
+    "LastUpdate": 1798125750
   }
 ]
