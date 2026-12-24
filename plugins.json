@@ -3,5 +3,10 @@
     "internalName": "ActionLens",
     "repository": "ungeho/ActionLens",
     "summary": "アクションの効果範囲・威力・使い分けを Tooltip に表示します。範囲プレビューと回復量シミュレーションの画面もあります。"
+  },
+  {
+    "internalName": "SimpleLens",
+    "repository": "ungeho/SimpleLens",
+    "summary": "アクションの Tooltip の説明文を、範囲の形・対象数の目安・コンボの順番のアイコンに置き換えます。Shift キーで公式の表示に戻ります。ActionLens が有効な間は自動で止まります。"
   }
 ]

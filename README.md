@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/ungeho/MyDalamudPlugins/master/pluginmaster.js
 | | プラグイン | 説明 | 状態 | 開発・不具合報告 |
 |---|---|---|---|---|
 | <img src="icons/ActionLens.png" width="64" alt=""> | **ActionLens** | アクションの効果範囲・威力・使い分けを Tooltip に表示します。範囲プレビューと回復量シミュレーションの画面もあります。 | 公開中<br>0.2.0.0(API 15) | [リポジトリ](https://github.com/ungeho/ActionLens)<br>[不具合報告](https://github.com/ungeho/ActionLens/issues) |
+| <img src="icons/SimpleLens.png" width="64" alt=""> | **SimpleLens** | アクションの Tooltip の説明文を、範囲の形・対象数の目安・コンボの順番のアイコンに置き換えます。Shift キーで公式の表示に戻ります。ActionLens が有効な間は自動で止まります。 | **準備中**<br>まだ導入できません | [リポジトリ](https://github.com/ungeho/SimpleLens)<br>(公開前は開けません) |
 <!-- plugins:end -->
 
 「準備中」のプラグインは、上の URL を登録しても、まだ Dalamud の一覧に出ません。
